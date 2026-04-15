@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AI-Ticketing-System.API/AI-Ticketing-System.API.csproj" />
+  <Project Path="AI-Ticketing-System.Core/AI-Ticketing-System.Core.csproj" />
+  <Project Path="AI-Ticketing-System.Infrastructure/AI-Ticketing-System.Infrastructure.csproj" />
+  <Project Path="AI-Ticketing-System.Services/AI-Ticketing-System.Services.csproj" />
+  <Project Path="AI-Ticketing-System.Testing/AI-Ticketing-System.Testing.csproj" />
+</Solution>

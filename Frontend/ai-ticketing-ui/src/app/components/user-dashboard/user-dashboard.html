@@ -1,0 +1,22 @@
+<h2>User Dashboard</h2>
+
+
+<table border="1" ngSkipHydration>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Description</th>
+      <th>Status</th>
+      <th>Engineer</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let t of tickets">
+      <td>{{t.id}}</td>
+      <td>{{t.description}}</td>
+      <td>{{t.status}}</td>
+      <td>{{t.engineer}}</td>
+    </tr>
+  </tbody>
+</table>
